@@ -193,7 +193,24 @@ eenmalige berichten die Ben zelf aanlevert, zoals het kasteeltje).
   wachtrij: Hyves toont dan een voorbeeld. Zet hem dan niet ook nog in de tekst, dat kost tekens.
 
 - Nederlands, informeel en gezellig, alsof Ben het zelf schrijft voor zijn community.
-- Varieer elke dag in woorden en opbouw; geen vaste sjablonen, geen hashtags, hooguit een paar emoji.
+- **Toon: zoals de Albert Heijn-hyve, maar net iets serieuzer.** AH schrijft enthousiast en
+  persoonlijk, met veel "!!" en "??", "XD", ":P" en altijd een vraag aan de leden. Neem die energie
+  over, maar zonder kinderlijke spelling ("vri3ndj3s", "<333", "hvj xxx") en zonder overdrijven:
+  hooguit één "XD" of ":P" per bericht, en de feiten blijven kloppen.
+- **Gebruik Hyves-emoji.** Hyves heeft eigen emoji die je als code in de tekst zet (de app toont ze
+  als animaatje). Gebruik er 1–3 per bericht, plus eventueel 1–2 gewone emoji. Beschikbaar:
+  `:baby:` `:beer:` `:cheer:` `:cheerleader:` `:crazy:` `:crying:` `:dancing_banana:` `:dj:`
+  `:fireworks:` `:hamster:` `:hearts:` `:hitchhike:` `:hmm:` `:hungry:` `:kissing:` `:laughing_hard:`
+  `:lol:` `:lol_on_ground:` `:love:` `:party:` `:santa:` `:santa_horse:` `:shining:` `:spinning_head:`
+  `:superman:` `:swinging:` `:weird:` `:worship:` (nooit `:finger:`).
+  - Voetbal: bijv. `:cheer:` `:party:` `:fireworks:` `:beer:` (na een overwinning), `:crying:` (na een
+    nederlaag), `:hmm:` (VAR/discussie), `:worship:` `:superman:` (wereldgoal of held), `:spinning_head:`.
+  - Poker: bijv. `:hmm:` (lastige beslissing), `:shining:` `:fireworks:` (grote winst), `:worship:`,
+    `:crazy:` `:spinning_head:` (gekke hand), `:superman:`.
+  - Vastgoed: zakelijker; 1 Hyves-emoji (`:hmm:`, `:shining:`) of een gewone emoji (🏡 📈 💶), geen XD.
+  - Rond de feestdagen mag `:santa:`.
+  Een code telt mee voor de 500 tekens (`:dancing_banana:` = 16 tekens).
+- Varieer elke dag in woorden en opbouw; geen vaste sjablonen, geen hashtags.
 - Kort en to-the-point. Geen dingen verzinnen: alleen feiten die je hebt gecontroleerd.
 - Nodig mensen uit om te reageren: eindig (behalve bij een kale videolink) met een vraag waar ze
   hun mening onder kwijt kunnen.

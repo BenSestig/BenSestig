@@ -52,5 +52,35 @@
     "voetbal": 904,
     "poker": 896,
     "vastgoed": 908
-  }
+  },
+  "hyves_emoji": [
+    ":baby:",
+    ":beer:",
+    ":cheer:",
+    ":cheerleader:",
+    ":crazy:",
+    ":crying:",
+    ":dancing_banana:",
+    ":dj:",
+    ":fireworks:",
+    ":hamster:",
+    ":hearts:",
+    ":hitchhike:",
+    ":hmm:",
+    ":hungry:",
+    ":kissing:",
+    ":laughing_hard:",
+    ":lol:",
+    ":lol_on_ground:",
+    ":love:",
+    ":party:",
+    ":santa:",
+    ":santa_horse:",
+    ":shining:",
+    ":spinning_head:",
+    ":superman:",
+    ":swinging:",
+    ":weird:",
+    ":worship:"
+  ]
 }
