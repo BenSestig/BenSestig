@@ -1,0 +1,6 @@
+# Your password and every screenshot of your account stay on your machine.
+.env
+runs/
+discover/
+node_modules/
+cron.log

@@ -1,0 +1,10 @@
+{
+  "sport": "Tenis",
+  "centre": "Retiro",
+  "court": "Terraza",
+  "weekday": "saturday",
+  "time": "10:00",
+  "durationMinutes": 60,
+  "maxPriceEuros": 15,
+  "payWith": "monedero"
+}
